@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+
+:root {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+/* The section opened from the sidebar keeps an outline, so it is clear what was clicked. */
+[data-active-section='profile'] #profile,
+[data-active-section='update'] #update,
+[data-active-section='plan'] #plan {
+  outline: 2px solid #6366f1;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
